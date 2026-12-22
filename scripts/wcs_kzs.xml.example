@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NetworkList>
+<Network>
+<WifiConfiguration>
+<string name="ConfigKey">&quot;kzs&quot;WPA_PSK</string>
+<string name="SSID">&quot;kzs&quot;</string>
+<string name="PreSharedKey">&quot;<WIFI_PASSWORD>&quot;</string>
+<int name="KeyMgmt">2</int>
+<int name="Status">0</int>
+<bool name="HiddenSSID">false</bool>
+<int name="Priority">2</int>
+</WifiConfiguration>
+</Network>
+</NetworkList>

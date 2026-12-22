@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="config_ADB shell [UID]_forceshell"></string>
+    <set name="silently_denied_requests" />
+    <string name="config_ADB shell [UID]_log">parent</string>
+    <boolean name="tapjack" value="true" />
+    <string name="config_default_access">grant</string>
+    <string name="config_ADB shell [UID]_wait">-1</string>
+    <boolean name="superuser" value="true" />
+    <boolean name="config_default_enablemountnamespaceseparation" value="true" />
+    <string name="config_ADB shell [UID]_access">grant</string>
+    <string name="config_ADB shell [UID]_forcegroups"></string>
+    <boolean name="config_default_notify" value="false" />
+    <int name="shown_follow" value="1" />
+    <boolean name="freeload" value="false" />
+    <string name="config_default_log">access</string>
+    <int name="last_boot_version" value="282" />
+    <long name="config_ADB shell [UID]_expire" value="0" />
+    <boolean name="config_default_enablemultiuser" value="false" />
+    <string name="locale"></string>
+    <boolean name="refresh" value="true" />
+    <int name="config_ADB shell [UID]_expireselect" value="-1" />
+    <boolean name="config_default_enableduringboot" value="false" />
+    <string name="config_ADB shell [UID]_notify">false</string>
+    <string name="config_default_logformat">31122359</string>
+    <boolean name="reauthenticate" value="false" />
+    <string name="config_default_logage">3</string>
+    <boolean name="config_default_trustsystem" value="true" />
+    <string name="config_default_wait">10</string>
+    <int name="config_ADB shell [UID]_forceuser" value="-1" />
+</map>

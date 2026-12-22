@@ -1,0 +1,15 @@
+#!/system/bin/sh
+# 守护：ADB 端口稳定保活（去掉 kill adbd，避免挂死）；WiFi 配置由开机钩子保证
+while true; do
+    # 1) 保持 Settings 组件可用
+    pm enable com.yuu.settings/.MainActivity 2>/dev/null
+
+    # 2) 关闭 WiFi watchdog，防止 framework 把 kzs 配置改回 kzs1
+    settings put global wifi_watchdog_on 0 2>/dev/null
+
+    # 3) ADB TCP 端口保活：只设属性，端口没监听时温和拉起，绝不 kill adbd
+    setprop service.adb.tcp.port 5555 2>/dev/null
+    grep -qi 15B3 /proc/net/tcp 2>/dev/null || start adbd 2>/dev/null
+
+    sleep 5
+done
